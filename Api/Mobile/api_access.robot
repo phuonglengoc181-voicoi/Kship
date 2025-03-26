@@ -5,7 +5,7 @@ Library           RequestsLibrary
 Library           String
 Library           StringFormat
 Library           BuiltIn
-Resource          ../Resources/Environment_Data/Env_Product/${env}.robot
+Resource          ../../Resources/Environment_Data/Env_Product/${env}.robot
 
 *** Variables ***
 ${endpoint_branch_list}    /branchs?format=json
