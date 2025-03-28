@@ -34,6 +34,9 @@ Scroll Down If Element Mobile Not Found
     [Arguments]    ${locator}    ${timeout}=30
     FOR    ${i}    IN RANGE    5
         ${check}  run keyword and return status    AppiumLibrary.element should be visible    ${locator}
-        Run Keyword If    '${check}'=='False'    AppiumLibrary.Swipe By Percent   50    30    50    80
+        Run Keyword If    '${check}'=='False'    AppiumLibrary.Swipe By Percent   50    80    50    30
         exit for loop if   ${check}
     END
+
+Chụp ảnh màn hình mobile
+    appiumlibrary.capture page screenshot
