@@ -10,15 +10,25 @@ Resource           ../../Pages/app.robot
 Check giá GHN
     [Tags]    KShip_System_Moblie_Case_1       system       mobile
     Mở app KiotViet
+    Chụp ảnh màn hình mobile    
     Click menu bán hàng
+    Chụp ảnh màn hình mobile
     Kiểm tra nếu có popup báo còn đơn hàng chưa hoàn tất thì click button Không tiếp tục xử lý đơn hàng này
+    Chụp ảnh màn hình mobile
     Chọn sản phẩm đầu tiên trong menu bán hàng và click button Xong để vào màn hình Thanh toán
+    Chụp ảnh màn hình mobile
     Chọn khách hàng
+    Chụp ảnh màn hình mobile
     Click button Thanh toán
+    Chụp ảnh màn hình mobile
     Kiểm tra đang ở màn hình Thanh toán
+    Chụp ảnh màn hình mobile
     Scroll down màn hình và ấn Chọn dịch vụ vận chuyển
+    Chụp ảnh màn hình mobile
     Kiểm tra đang ở màn hình Dịch vụ vận chuyển
+    Chụp ảnh màn hình mobile
     Kiểm tra hiển thị tên dịch vụ vận chuyển - bên phải là giá tiền    Giao hàng nhanh - Tiêu chuẩn
+    Chụp ảnh màn hình mobile
     Kiểm tra dịch vụ vận chuyển Enable trạng thái có thể tick chọn     Giao hàng nhanh - Tiêu chuẩn
     Chụp ảnh màn hình mobile
 

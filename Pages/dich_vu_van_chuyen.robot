@@ -6,4 +6,4 @@ ${title_dich_vu_van_chuyen}                         //android.view.View[@content
 
 *** Keywords ***
 Kiểm tra đang ở màn hình Dịch vụ vận chuyển
-    appiumlibrary.page should contain element       ${title_dich_vu_van_chuyen}
+    appiumlibrary.wait until page contains element       ${title_dich_vu_van_chuyen}

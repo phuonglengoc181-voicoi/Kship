@@ -1,4 +1,5 @@
 *** Variables ***
+#8.2.2.3 (25030502) app tester
 ${browser}                  headlesschrome
 ${web_url}                  https://devdevdev.kvpos.com:8443/man/#
 ${website}                  https://devdevdev.dev-kiotvietweb.fun/
